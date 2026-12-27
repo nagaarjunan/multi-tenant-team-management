@@ -43,7 +43,7 @@ const seedDefaultUsersIfEmpty = async () => {
 };
 
 const connectDB = async (retries = 5, delay = 2000) => {
-  const mongoUri = process.env.MONGO_URI || 'mongodb://127.0.0.1:27017/project_manage';
+  const mongoUri = process.env.MONGO_URI;
 
   // Attach Mongoose lifecycle events
   mongoose.connection.on('disconnected', () => {
